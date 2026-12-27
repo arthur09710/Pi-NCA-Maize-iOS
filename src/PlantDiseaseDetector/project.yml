@@ -1,0 +1,81 @@
+name: PlantDiseaseDetector
+
+options:
+  bundleIdPrefix: com.plantdisease
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  defaultConfig: Debug
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1"      # iPhone only
+    ENABLE_PREVIEWS: YES
+
+targets:
+  PlantDiseaseDetector:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: 病害检测
+        APIBaseURL: "https://example.invalid"
+        UpdateManifestURL: ""
+        CFBundleName: PlantDiseaseDetector
+        CFBundleShortVersionString: "1.11.2"
+        CFBundleVersion: "13"
+        LSRequiresIPhoneOS: true
+        NSCameraUsageDescription: "需要访问相机拍摄叶片照片以进行病害检测"
+        NSPhotoLibraryUsageDescription: "需要访问相册选择叶片照片进行病害检测"
+        NSPhotoLibraryAddUsageDescription: "需要保存检测结果图片到相册"
+        NSLocationWhenInUseUsageDescription: "拍摄时自动记录 GPS 坐标，作为检测数据的地理标签"
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIRequiresFullScreen: true
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.plantdisease.detector
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+
+    sources:
+      - path: PlantDiseaseDetectorApp.swift
+      - path: ContentView.swift
+      - path: Camera
+      - path: Inference
+      - path: Views
+      - path: Models
+      - path: Managers
+      - path: Networking
+      - path: Queue
+      - path: Storage
+      - path: Assets.xcassets
+      - path: YOLO11s.mlpackage
+        buildPhase: resources
+      - path: NCA.mlpackage
+        buildPhase: resources
+      - path: SAMEncoder.mlmodelc
+        buildPhase: resources
+      - path: SAMDecoder.mlmodelc
+        buildPhase: resources
+
+      - path: SeverityModels/SeverityLabel0.mlmodelc
+        buildPhase: resources
+      - path: SeverityModels/SeverityLabel1.mlmodelc
+        buildPhase: resources
+      - path: SeverityModels/SeverityLabel2.mlmodelc
+        buildPhase: resources
+
+    dependencies: []

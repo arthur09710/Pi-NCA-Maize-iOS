@@ -1,0 +1,235 @@
+{
+  "release": "source-code-and-deployment-models",
+  "weights_included": true,
+  "description": "Public deployment model resources under src/PlantDiseaseDetector. No study images, annotations or result data are included.",
+  "models": [
+    {
+      "path": "YOLO11s.mlpackage",
+      "size_bytes": 37831475,
+      "files": [
+        {
+          "path": "YOLO11s.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+          "size_bytes": 146186,
+          "sha256": "5e64afca1a8c44de6a8ea579b98dc2ff8c1c0f3f404cf242371b145d000c9c2d"
+        },
+        {
+          "path": "YOLO11s.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+          "size_bytes": 37684672,
+          "sha256": "cc81ba3b0f192d54790ede1b31c408dac8498d87e4da3d6eceddc2d7f9ddb2b2"
+        },
+        {
+          "path": "YOLO11s.mlpackage/Manifest.json",
+          "size_bytes": 617,
+          "sha256": "1b0b81192b239335300e2c28ee352089d5e9fbad3823b31bc8b0a4fb66da3221"
+        }
+      ]
+    },
+    {
+      "path": "NCA.mlpackage",
+      "size_bytes": 111175,
+      "files": [
+        {
+          "path": "NCA.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+          "size_bytes": 19102,
+          "sha256": "c32fb6b8d5d3d0463b0e8628c8cb3443558df89294aee0ad2f6f502f9ebc7ef0"
+        },
+        {
+          "path": "NCA.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+          "size_bytes": 91456,
+          "sha256": "00abb5f2de5d93d648dd6d2b29306f7e5815c21e997e4a302d72c321c7b89f6f"
+        },
+        {
+          "path": "NCA.mlpackage/Manifest.json",
+          "size_bytes": 617,
+          "sha256": "491335886c03017756f699ed3a2c85983e591d8933deb132f8f34480dc16b629"
+        }
+      ]
+    },
+    {
+      "path": "SAMEncoder.mlmodelc",
+      "size_bytes": 14146934,
+      "files": [
+        {
+          "path": "SAMEncoder.mlmodelc/analytics/coremldata.bin",
+          "size_bytes": 243,
+          "sha256": "26d88e00cdbb1ff0c8e5eb4ea479f24d1ef5dce42c2320dbbacb1a532118fe55"
+        },
+        {
+          "path": "SAMEncoder.mlmodelc/coremldata.bin",
+          "size_bytes": 411,
+          "sha256": "801c0e89d190b23d5eb714f580d71567d12306232627122d59b775b3ae0f267a"
+        },
+        {
+          "path": "SAMEncoder.mlmodelc/metadata.json",
+          "size_bytes": 2171,
+          "sha256": "8782db3f86b1e0c87714565f3750b058144f036deb035752981b9c2768f618ae"
+        },
+        {
+          "path": "SAMEncoder.mlmodelc/model.mil",
+          "size_bytes": 227501,
+          "sha256": "134d657712b6c6bd94e5b96a6e17867deb9020f9909b2bc34667fe36b9ba7486"
+        },
+        {
+          "path": "SAMEncoder.mlmodelc/weights/weight.bin",
+          "size_bytes": 13916608,
+          "sha256": "7ed1fb66938eaa1830e0c255b8abe3b9d443ea6bc424135996b7d6688b146ee2"
+        }
+      ]
+    },
+    {
+      "path": "SAMDecoder.mlmodelc",
+      "size_bytes": 12460469,
+      "files": [
+        {
+          "path": "SAMDecoder.mlmodelc/analytics/coremldata.bin",
+          "size_bytes": 243,
+          "sha256": "08d8d468862be4ff682c67f0a4c4d5cc831fabeabd658734b9d7f51dac68c0a2"
+        },
+        {
+          "path": "SAMDecoder.mlmodelc/coremldata.bin",
+          "size_bytes": 493,
+          "sha256": "83765f93323417b8a1734b6aeb979989fe8288d6c7f4f574faddc94245989cd4"
+        },
+        {
+          "path": "SAMDecoder.mlmodelc/metadata.json",
+          "size_bytes": 3340,
+          "sha256": "a3a9c4c5ef7bd26f3f272bb71e25531fe542c2ce98d3684c86e5b6e251119fcf"
+        },
+        {
+          "path": "SAMDecoder.mlmodelc/model.mil",
+          "size_bytes": 134665,
+          "sha256": "2d7f6c30ea85874b21a9b7e50f2c7487d6428c6af14c194733debb825ac3d521"
+        },
+        {
+          "path": "SAMDecoder.mlmodelc/weights/weight.bin",
+          "size_bytes": 12321728,
+          "sha256": "243d00c90b4c6cfae116f93b8970e0f8792952e8b18567d885e6acadde82a24d"
+        }
+      ]
+    },
+    {
+      "path": "SeverityModels/SeverityLabel0.mlmodelc",
+      "size_bytes": 16698,
+      "files": [
+        {
+          "path": "SeverityModels/SeverityLabel0.mlmodelc/analytics/coremldata.bin",
+          "size_bytes": 211,
+          "sha256": "0d81e12d39e812caa6fb8c4a55e25b2596073407ca5780184cd7862cac8ccb3a"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel0.mlmodelc/coremldata.bin",
+          "size_bytes": 633,
+          "sha256": "5577e6b65f7b0413204db4ee7dec1990db2116b181f937adf97ecac1977022ec"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel0.mlmodelc/metadata.json",
+          "size_bytes": 1943,
+          "sha256": "62cd7041e5ec49c57242f307ad67de05314e718d3d685a7d73e415d45683274b"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel0.mlmodelc/model0/coremldata.bin",
+          "size_bytes": 250,
+          "sha256": "aa0df169c375e3f283eabdcdff1b6ac3d0074e325977bf2a06f2e889ea249ee3"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel0.mlmodelc/model1/coremldata.bin",
+          "size_bytes": 197,
+          "sha256": "a6288a1553a4ca98351f8f10fc1de4bad9905cc7d6a9dddbc75b808561412d77"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel0.mlmodelc/model2/_B0000.DAT",
+          "size_bytes": 13292,
+          "sha256": "9bb78df71201525cb57e150de711fe4ff7b8bf43de26e76001f302ece73906ff"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel0.mlmodelc/model2/coremldata.bin",
+          "size_bytes": 172,
+          "sha256": "8d55e39897c282ec65104533a7193724aa401af2bf64dfc8e2dd971c288d3553"
+        }
+      ]
+    },
+    {
+      "path": "SeverityModels/SeverityLabel1.mlmodelc",
+      "size_bytes": 58138,
+      "files": [
+        {
+          "path": "SeverityModels/SeverityLabel1.mlmodelc/analytics/coremldata.bin",
+          "size_bytes": 211,
+          "sha256": "87b2589f0dcd743081e956a5e94833a38cb3f3e98f4e40eca937053720663310"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel1.mlmodelc/coremldata.bin",
+          "size_bytes": 633,
+          "sha256": "0f385039a47bc85f8cd327663ceed10375b86b304b3667ab07a90b867db9ff34"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel1.mlmodelc/metadata.json",
+          "size_bytes": 1943,
+          "sha256": "943c6e2bfe52beeca670e714b4de7160f25436ba4416695812ba8ce71027ad52"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel1.mlmodelc/model0/coremldata.bin",
+          "size_bytes": 250,
+          "sha256": "aa0df169c375e3f283eabdcdff1b6ac3d0074e325977bf2a06f2e889ea249ee3"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel1.mlmodelc/model1/coremldata.bin",
+          "size_bytes": 197,
+          "sha256": "3b4b47fd27e371cdb5466e1af06d62d21a7ab9bfe5a002dc44ae285a80dec573"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel1.mlmodelc/model2/_B0000.DAT",
+          "size_bytes": 54732,
+          "sha256": "dab48735eb8511dbe965fa35792bbf6658b5a243d8d5d9f35a28a7b94287c22b"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel1.mlmodelc/model2/coremldata.bin",
+          "size_bytes": 172,
+          "sha256": "8d55e39897c282ec65104533a7193724aa401af2bf64dfc8e2dd971c288d3553"
+        }
+      ]
+    },
+    {
+      "path": "SeverityModels/SeverityLabel2.mlmodelc",
+      "size_bytes": 408346,
+      "files": [
+        {
+          "path": "SeverityModels/SeverityLabel2.mlmodelc/analytics/coremldata.bin",
+          "size_bytes": 211,
+          "sha256": "a6561ecc715c9b0b2bf12e831306fbb27615796cdd80c3f860c26f1a82398fe0"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel2.mlmodelc/coremldata.bin",
+          "size_bytes": 633,
+          "sha256": "026f88c10ba362f198e8ce44aad013daef66c236616a5a616c967a0da3e7be3f"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel2.mlmodelc/metadata.json",
+          "size_bytes": 1943,
+          "sha256": "780402a5fa758e688f01e3dbb75d2eee26dba61bf5d0300d794e7e9a0b4f1042"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel2.mlmodelc/model0/coremldata.bin",
+          "size_bytes": 250,
+          "sha256": "aa0df169c375e3f283eabdcdff1b6ac3d0074e325977bf2a06f2e889ea249ee3"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel2.mlmodelc/model1/coremldata.bin",
+          "size_bytes": 197,
+          "sha256": "165d7a5073b055b2f955a50084c9c7a90e8318470bb2eea2d6dc77696cef1f0b"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel2.mlmodelc/model2/_B0000.DAT",
+          "size_bytes": 404940,
+          "sha256": "4bcacb9aef2b93ce3736d436e7def185eefb4386052c50c1cbddbcf4eb1ec4cb"
+        },
+        {
+          "path": "SeverityModels/SeverityLabel2.mlmodelc/model2/coremldata.bin",
+          "size_bytes": 172,
+          "sha256": "8d55e39897c282ec65104533a7193724aa401af2bf64dfc8e2dd971c288d3553"
+        }
+      ]
+    }
+  ],
+  "resource_base": "src/PlantDiseaseDetector"
+}

@@ -1,0 +1,11 @@
+*.swift text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.plist text eol=lf
+*.pbxproj text eol=lf
+*.xcworkspacedata text eol=lf
+*.bin binary
+*.DAT binary
+*.mlmodel binary
+*.png binary

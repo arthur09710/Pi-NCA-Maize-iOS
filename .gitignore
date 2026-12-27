@@ -1,0 +1,72 @@
+# Operating-system and editor files
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Local and private data; the availability statement remains public
+/data/*
+!/data/README.md
+/private/
+/datasets/
+/inputs/
+/outputs/
+/predictions/
+/exports/
+/logs/
+*.log
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+
+# Research images, masks and arrays. Keep only the application icon.
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.heic
+*.HEIC
+*.npy
+*.npz
+!src/PlantDiseaseDetector/Assets.xcassets/AppIcon.appiconset/*.png
+
+# Xcode-generated and personal settings
+DerivedData/
+build/
+*.xcarchive/
+*.ipa
+*.dSYM/
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.bak
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+
+# Local credentials and deployment settings
+.env
+.env.*
+!.env.example
+*.local.*
+
+# Do not add Python training checkpoints or estimators by accident
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Deployment .mlpackage/.mlmodelc directories, their .bin/.DAT payloads,
+# and model metadata under src/ are intentionally NOT ignored.
